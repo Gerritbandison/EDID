@@ -1,0 +1,23 @@
+{
+  "FileShare": {
+    "Enabled": true,
+    "Path": "\\\\server\\share\\EDIDData",
+    "Comment": "Network share path where JSON files will be saved. Ensure devices have write access."
+  },
+  "Webhook": {
+    "Enabled": false,
+    "Url": "https://your-webhook-url.com/api/edid",
+    "Headers": {
+      "Authorization": "Bearer YOUR_API_KEY_HERE",
+      "X-Custom-Header": "Value"
+    },
+    "Comment": "HTTP POST endpoint that accepts JSON data. Useful for Azure Functions, Logic Apps, or custom APIs."
+  },
+  "AzureBlob": {
+    "Enabled": false,
+    "StorageAccount": "yourstorageaccount",
+    "Container": "edid-data",
+    "SasToken": "?sv=2021-06-08&ss=b&srt=sco&sp=rwdlacx&se=2025-12-31T23:59:59Z&st=2024-01-01T00:00:00Z&spr=https&sig=YOUR_SIGNATURE_HERE",
+    "Comment": "Azure Blob Storage with SAS token. Generate SAS token with write permissions from Azure Portal."
+  }
+}

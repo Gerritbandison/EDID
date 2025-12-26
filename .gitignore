@@ -1,0 +1,32 @@
+# Collected EDID data
+*.json
+!config.json
+!examples/function.json
+
+# Export outputs
+EDID_Export_*.csv
+EDID_Export_*.json
+EDID_Report_*.html
+
+# Logs
+*.log
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# PowerShell
+*.ps1xml
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# IDE
+.vscode/
+.vs/
+*.code-workspace
+
+# Local config overrides
+config.local.json
